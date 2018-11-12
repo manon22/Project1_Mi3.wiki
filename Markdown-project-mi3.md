@@ -1,5 +1,14 @@
 Welcome to the Project1_Mi3!
 
+# 12.11.2018
+  - xampp server setup, en login api uitgetest
+  - connectie stellen met database en api [xampp directory => htdocs => *zelf gekozen foldernaam*]
+  - 2u
+
+# 5.11.2018
+  - les gevolgd en enkele oefening zelf uitgeprobeerd 
+  - 2u
+
 # 15.10.2018
   - alles van les 3 volledig geïnstalleerd --> succesfull: cordova build android
   - cordova phoneapp werkt 
